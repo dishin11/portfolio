@@ -1,0 +1,132 @@
+
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #87ceeb;
+}
+
+/* Home section */
+.home {
+    background-color: #dceafa;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.home h2 {
+    color: #1e3a5f;
+    font-size: 32px;
+}
+
+.home p {
+    max-width: 600px;
+    margin: 15px auto 25px;
+    line-height: 1.6;
+}
+
+.button {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Common sections */
+section:not(.home) {
+    padding: 35px 10%;
+    margin: 20px auto;
+    background-color: white;
+}
+
+section h2 {
+    color: #1e3a5f;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section p {
+    line-height: 1.6;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #dceafa;
+    color: #1e3a5f;
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+/* Projects */
+.project {
+    background-color: #f4f7fb;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 4px solid #1e3a5f;
+}
+
+.project h3 {
+    color: #1e3a5f;
+}
+
+.project a,
+#contact a {
+    color: #1e3a5f;
+}
+
+/* Education */
+.education {
+    background-color: #f4f7fb;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section:not(.home) {
+        padding: 25px 6%;
+    }
+}
